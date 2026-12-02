@@ -1,0 +1,1 @@
+{"description":"Pitch a Game in One Line entry: one line pitching an original game idea to a publisher.","license":"MIT","main":"main.ts","name":"u-shino-pitch-a-game-in-one-line-a0014c57-v3","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
